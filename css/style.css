@@ -2,27 +2,25 @@
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: Arial, sans-serif;
     font-size: 1.1rem;
     line-height: 1.6;
-    text-align-last: center;
+    text-align: center;
     margin: 0;
     padding: 0;
 }
 
-
-.navigation{
+.navigation {
     background-color: aquamarine;
     color: white;
     border-radius: 4px;
     text-align: center;
     padding-top: 20px;
     padding-bottom: 20px;
-    text-justify: auto;
 }
 
-.container{
+.container {
     width: 90%;
     max-width: 900px;
     margin: 0 auto;
@@ -30,28 +28,28 @@ body{
 
 .hero {
     background-color: rgb(127, 131, 130);
-    color:rgb(235, 235, 235);
+    color: rgb(235, 235, 235);
     padding: 24px 16px;
 }
 
-.hero h1{
-    margin: 0 0 8px 0
+.hero h1 {
+    margin: 0 0 8px 0;
 }
 
-.hero p{
-    margin: 4px 0
+.hero p {
+    margin: 4px 0;
 }
 
-main{
-    background-color:bisque;
+main {
+    background-color: bisque;
     padding: 24px 16px;
 }
 
-.section {
+section {
     margin-bottom: 28px;
 }
 
-.profile-wrap{
+.profile-wrap {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -59,7 +57,7 @@ main{
     margin: 16px 0 28px 0;
 }
 
-.profile-img{
+.profile-img {
     display: block;
     width: 280px;
     max-width: 100%;
@@ -67,14 +65,14 @@ main{
     border-radius: 50%;
 }
 
-.html-activities{
+.html-activities {
     display: inline-block;
     text-align: left;
     margin-bottom: 0;
     padding-bottom: 16px;
 }
 
-.footer{
+.footer {
     background-color: rgb(61, 255, 197);
     color: rgb(134, 22, 22);
     margin: 0;
